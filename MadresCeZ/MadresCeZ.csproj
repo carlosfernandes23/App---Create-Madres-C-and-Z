@@ -46,45 +46,47 @@
     <Reference Include="System.Xml" />
     <Reference Include="Tekla.Application.Library, Version=2021.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\TeklaStructures\2024.0\bin\Tekla.Application.Library.dll</HintPath>
+      <HintPath>..\..\..\..\..\..\..\TeklaStructures\2025.0\bin\Tekla.Application.Library.dll</HintPath>
     </Reference>
     <Reference Include="Tekla.Structures, Version=2021.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\TeklaStructures\2024.0\bin\Tekla.Structures.dll</HintPath>
+      <HintPath>..\..\..\..\..\..\..\TeklaStructures\2025.0\bin\Tekla.Structures.dll</HintPath>
     </Reference>
     <Reference Include="Tekla.Structures.Analysis, Version=2021.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\TeklaStructures\2024.0\bin\Tekla.Structures.Analysis.dll</HintPath>
+      <HintPath>..\..\..\..\..\..\..\TeklaStructures\2025.0\bin\Tekla.Structures.Analysis.dll</HintPath>
     </Reference>
     <Reference Include="Tekla.Structures.Catalogs, Version=2021.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\TeklaStructures\2024.0\bin\Tekla.Structures.Catalogs.dll</HintPath>
+      <HintPath>..\..\..\..\..\..\..\TeklaStructures\2025.0\bin\Tekla.Structures.Catalogs.dll</HintPath>
     </Reference>
     <Reference Include="Tekla.Structures.Datatype, Version=2021.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\TeklaStructures\2024.0\bin\Tekla.Structures.Datatype.dll</HintPath>
+      <HintPath>..\..\..\..\..\..\..\TeklaStructures\2025.0\bin\Tekla.Structures.Datatype.dll</HintPath>
     </Reference>
     <Reference Include="Tekla.Structures.Dialog, Version=2021.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\TeklaStructures\2024.0\bin\Tekla.Structures.Dialog.dll</HintPath>
+      <HintPath>..\..\..\..\..\..\..\TeklaStructures\2025.0\bin\Tekla.Structures.Dialog.dll</HintPath>
     </Reference>
     <Reference Include="Tekla.Structures.Drawing, Version=2021.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\TeklaStructures\2024.0\bin\Tekla.Structures.Drawing.dll</HintPath>
+      <HintPath>..\..\..\..\..\..\..\TeklaStructures\2025.0\bin\Tekla.Structures.Drawing.dll</HintPath>
     </Reference>
-    <Reference Include="Tekla.Structures.Geometry3d.Compatibility">
-      <HintPath>..\..\..\..\..\TeklaStructures\2024.0\bin\Tekla.Structures.Geometry3d.Compatibility.dll</HintPath>
+    <Reference Include="Tekla.Structures.Geometry3d.Compatibility, Version=2024.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\TeklaStructures\2025.0\bin\Tekla.Structures.Geometry3d.Compatibility.dll</HintPath>
     </Reference>
-    <Reference Include="Tekla.Structures.Internal">
-      <HintPath>..\..\..\..\..\TeklaStructures\2024.0\bin\Tekla.Structures.Internal.dll</HintPath>
+    <Reference Include="Tekla.Structures.Internal, Version=2024.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\TeklaStructures\2025.0\bin\Tekla.Structures.Internal.dll</HintPath>
     </Reference>
     <Reference Include="Tekla.Structures.Model, Version=2021.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\TeklaStructures\2024.0\bin\Tekla.Structures.Model.dll</HintPath>
+      <HintPath>..\..\..\..\..\..\..\TeklaStructures\2025.0\bin\Tekla.Structures.Model.dll</HintPath>
     </Reference>
     <Reference Include="Tekla.Structures.Plugins, Version=2021.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\TeklaStructures\2024.0\bin\Tekla.Structures.Plugins.dll</HintPath>
+      <HintPath>..\..\..\..\..\..\..\TeklaStructures\2025.0\bin\Tekla.Structures.Plugins.dll</HintPath>
     </Reference>
     <Reference Include="Tekla.Structures.Ui.WpfKit">
       <HintPath>..\..\..\..\..\TeklaStructures\2024.0\bin\Tekla.Structures.Ui.WpfKit.dll</HintPath>
